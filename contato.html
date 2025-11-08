@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato - Gabriel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="barra-navegacao">
+        <div class="container">
+            <div class="logo">Portifólio</div>
+            <button id="alternadorTema" class="alternador-tema" aria-label="Alternar tema">
+                <img src="night-mode-1.png" alt="Ícone de alternar tema" class="icone-tema-claro" width="20" height="20">
+                <img src="night-mode-2.png" alt="Ícone de alternar tema" class="icone-tema-escuro" width="20" height="20" style="display: none;">
+            </button>
+            <ul class="menu-nav">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="sobre.html">Sobre Mim</a></li>
+                <li><a href="projetos.html">Projetos</a></li>
+                <li><a href="habilidades.html">Habilidades</a></li>
+                <li><a href="contato.html" class="ativo">Contato</a></li>
+            </ul>
+            <div class="hamburguer">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="contato">
+        <div class="container">
+            <h1 class="aparecer">Contato</h1>
+            <div class="conteudo-contato aparecer-atraso">
+                <p>Entre em contato comigo através do formulário abaixo:</p>
+                <form id="formularioContato" class="formulario-contato">
+                    <div class="grupo-formulario">
+                        <label for="nome">Nome:</label>
+                        <input type="text" id="nome" name="nome" required>
+                    </div>
+                    <div class="grupo-formulario">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="grupo-formulario">
+                        <label for="mensagem">Mensagem:</label>
+                        <textarea id="mensagem" name="mensagem" rows="6" required></textarea>
+                    </div>
+                    <button type="submit" class="botao">Enviar Mensagem</button>
+                </form>
+                <div id="mensagemFormulario" class="mensagem-formulario"></div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            Gmail: gabrielferreira@gmail.com <br>
+            Instagram: gabriel_ferreira1105
+            <p>&copy; 2025 Gabriel - Todos os direitos reservados</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
